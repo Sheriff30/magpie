@@ -1,0 +1,214 @@
+{
+  "app": {
+    "name": "Magpie",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "notification": "Notification",
+    "page": "Page {page}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page",
+    "failed": "That didn’t save. Check your connection and try again.",
+    "loadFailed": "We couldn’t load this.",
+    "save": "Save"
+  },
+  "nav": {
+    "main": "Main menu",
+    "open": "Open the menu",
+    "settings": "Settings",
+    "decks": "Decks"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "signOut": "Sign out",
+    "guest": "Guest",
+    "leaveDemo": "Leave the demo"
+  },
+  "landing": {
+    "title": "Remember it for good",
+    "text": "Magpie shows you each card again just before you would forget it. A few minutes a day, and it stays.",
+    "try": "Try it now",
+    "next": "Turn the card",
+    "words": {
+      "saudade": "missing something that may never come back",
+      "komorebi": "sunlight through leaves",
+      "gezellig": "cosy, among friends",
+      "samar": "talking late into the night",
+      "sobremesa": "staying at the table after the meal"
+    },
+    "curve": {
+      "title": "Forgetting is a curve. Bend it.",
+      "text": "What you learn once is mostly gone in a week. Each time you recall it, it fades more slowly, so the reviews get further apart.",
+      "label": "Two lines over ninety days. Without reviews, memory falls to almost nothing within two weeks. With five reviews, further and further apart, it stays high.",
+      "today": "Today",
+      "helped": "With Magpie",
+      "alone": "Learnt once"
+    },
+    "points": {
+      "paste": {
+        "title": "Paste your list",
+        "text": "Two columns from a spreadsheet become a deck in one go."
+      },
+      "keys": {
+        "title": "Hands on the keyboard",
+        "text": "Space to turn a card, 1 to 4 to say how it went. Forty cards in five minutes."
+      },
+      "share": {
+        "title": "Hand a deck around",
+        "text": "Send a link. Everyone gets their own copy, on their own schedule."
+      }
+    },
+    "end": "What do you keep forgetting?"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "badEmail": "Enter a valid email address.",
+    "noPassword": "Enter your password.",
+    "noName": "Enter a name.",
+    "shortPassword": "Use at least {count} characters.",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back. Sign in to continue.",
+      "submit": "Sign in",
+      "forgot": "Forgot your password?",
+      "new": "New here?",
+      "invalid": "The email or password is incorrect.",
+      "failed": "We couldn’t sign you in. Check your connection and try again."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check {email} for a link to confirm your account, then sign in.",
+      "weak": "That password is too easy to guess. Try a longer one.",
+      "failed": "We couldn’t create your account. Check your connection and try again."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account for {email}, a link is on its way.",
+      "failed": "We couldn’t send the link. Check your connection and try again.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password",
+      "failed": "This link has expired or was already used. Ask for a new one.",
+      "again": "Send a new link"
+    }
+  },
+  "settings": {
+    "text": "How the app looks and reads.",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "demo": {
+    "title": "Demo",
+    "open": "Try the demo, no account needed",
+    "banner": "This is a demo only you can see.",
+    "loading": "Setting up your demo…",
+    "failed": "The demo couldn’t start",
+    "failedText": "Check your connection and try again."
+  },
+  "strength": {
+    "known": "{count} known",
+    "learning": "{count} on the way",
+    "fresh": "{count} new"
+  },
+  "decks": {
+    "text": "One for each thing you want to keep.",
+    "add": "New deck",
+    "name": "What is it about?",
+    "example": "Italian verbs",
+    "create": "Start the deck",
+    "cards": "No cards | {count} card | {count} cards",
+    "study": "Nothing to study | Study {count} card | Study {count} cards",
+    "rest": "Nothing due. Come back tomorrow.",
+    "emptyTitle": "No decks yet",
+    "emptyText": "Start one, add a few cards, and Magpie brings each back at the right time."
+  },
+  "deck": {
+    "cards": "Cards",
+    "remove": "Delete the deck",
+    "ask": "Delete {name}?",
+    "askText": "Its cards go with it, and what you know of them.",
+    "confirm": "Delete",
+    "emptyTitle": "An empty deck",
+    "emptyText": "Add a card, or paste a whole list at once.",
+    "goneTitle": "No such deck",
+    "goneText": "It was deleted, or it isn’t yours."
+  },
+  "card": {
+    "add": "Add a card",
+    "addMany": "Add many cards",
+    "addOne": "Add it",
+    "addCount": "Nothing to add | Add {count} card | Add {count} cards",
+    "added": "Nothing added | {count} card added. | {count} cards added.",
+    "front": "Front",
+    "back": "Back",
+    "pasted": "One card on each line",
+    "pastedHint": "Front ; back. Or paste two columns from a spreadsheet.",
+    "toMany": "Paste many at once",
+    "toOne": "Add them one by one",
+    "edit": "Change the card",
+    "editOf": "Change {front}",
+    "removeOf": "Delete {front}"
+  },
+  "share": {
+    "title": "Share the deck",
+    "text": "Anyone with the link can see the cards and take a copy. What you know stays with you.",
+    "copy": "Copy the link",
+    "copied": "Copied"
+  },
+  "study": {
+    "title": "Study",
+    "of": "Studying {name}",
+    "progress": "Known so far",
+    "left": "{count} left",
+    "stop": "Stop for now",
+    "show": "Show the answer",
+    "keysFlip": "or press Space",
+    "keysGrade": "or press 1 to 4",
+    "failed": "That card wasn’t saved. It will come up again."
+  },
+  "grade": {
+    "again": "Again",
+    "hard": "Hard",
+    "good": "Good",
+    "easy": "Easy",
+    "soon": "soon",
+    "days": "today | {count} day | {count} days"
+  },
+  "done": {
+    "title": "Done for now",
+    "nothing": "Nothing due",
+    "text": "No cards | {count} card put back. It returns when you are about to forget it. | {count} cards put back. Each returns when you are about to forget it.",
+    "rest": "Every card is where it should be. Come back tomorrow.",
+    "decks": "Back to the decks",
+    "add": "Add more cards"
+  },
+  "shared": {
+    "title": "A shared deck",
+    "hint": "Press one to turn it over.",
+    "take": "Take a copy",
+    "mine": "Open my deck",
+    "goneText": "It was deleted, or it isn’t shared any more."
+  }
+}

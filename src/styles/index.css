@@ -1,0 +1,133 @@
+@import '@fontsource-variable/lexend';
+@import '@fontsource-variable/cairo';
+@import '@fontsource-variable/spline-sans-mono';
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@import './palette.css';
+@import './tokens.css';
+@import './accent.css';
+@import './theme.css';
+@import './utilities.css';
+@import './motion.css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-brand-sans: 'Lexend Variable';
+  --font-brand-arabic: 'Cairo Variable';
+  --font-brand-mono: 'Spline Sans Mono Variable';
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-fg;
+  }
+
+  [dir='rtl'] body {
+    line-height: 1.7;
+  }
+}
+
+@theme inline {
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1.25rem;
+
+  /* The landing page's own sizes. */
+  --text-5xl: 3.25rem;
+  --text-5xl--line-height: 1.05;
+  --text-6xl: 4rem;
+  --text-6xl--line-height: 1.02;
+  --text-7xl: 5rem;
+  --text-7xl--line-height: 0.98;
+}
+
+/* A card that turns over. */
+@utility flip-scene {
+  perspective: 1200px;
+}
+
+@utility flip-card {
+  text-align: center;
+  transform-style: preserve-3d;
+  transition: transform 520ms cubic-bezier(0.3, 1.2, 0.4, 1);
+
+  &.is-flipped {
+    transform: rotateY(180deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+@utility flip-side {
+  backface-visibility: hidden;
+}
+
+@utility flip-back {
+  transform: rotateY(180deg);
+}
+
+/* The cards underneath. */
+@utility pile {
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--border);
+    border-radius: 1.25rem;
+    background: var(--surface);
+    transition: transform 300ms cubic-bezier(0.3, 1.4, 0.5, 1);
+  }
+
+  &::before {
+    transform: rotate(-2.2deg) translateY(-3px);
+  }
+
+  &::after {
+    transform: rotate(1.4deg);
+  }
+
+  &:hover::before {
+    transform: rotate(-4.5deg) translateY(-8px);
+  }
+
+  &:hover::after {
+    transform: rotate(3deg) translateY(-3px);
+  }
+
+  & > * {
+    z-index: 1;
+  }
+}
+
+@utility done-tick {
+  stroke-dasharray: 1;
+  animation: tick 700ms 150ms cubic-bezier(0.6, 0, 0.2, 1) backwards;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes tick {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@utility curve-draw {
+  stroke-dasharray: 1;
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: tick linear both;
+      animation-timeline: view();
+      animation-range: entry 30% cover 55%;
+    }
+  }
+}
