@@ -4,6 +4,7 @@ import { RouterLink } from 'vue-router';
 
 import AppLogo from '@/components/shared/AppLogo.vue';
 import LanguageToggle from '@/components/shared/LanguageToggle.vue';
+import MadeBy from '@/components/shared/MadeBy.vue';
 import ThemeToggle from '@/components/shared/ThemeToggle.vue';
 import { AppButton } from '@/components/ui';
 import { useTitle } from '@/composables/useTitle';
@@ -80,5 +81,6 @@ useTitle(() => t('landing.title'));
         </AppButton>
       </section>
     </main>
+    <MadeBy />
   </div>
 </template>
