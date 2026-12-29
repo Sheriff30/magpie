@@ -2,7 +2,7 @@
 
 Flashcards with spaced repetition: each card comes back just before you would forget it, and the gaps grow as you learn.
 
-**Live:** https://LIVE
+**Live:** https://magpie-gray.vercel.app
 
 ## What it does
 
